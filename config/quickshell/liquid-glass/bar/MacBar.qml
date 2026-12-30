@@ -217,7 +217,7 @@ Item {
                     spacing: 12
 
                     StatusItem {
-                        glyph: "\uf179"
+                        glyph: "\uf303"
                         open: mac.appleOpen
                         onTapped: mac.toggle("apple")
                     }
