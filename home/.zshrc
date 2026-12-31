@@ -56,3 +56,15 @@ if [[ "$PATH" == *cursor-agent/versions* && -x /usr/bin/node ]]; then
   unset _path_front _path_agent _path_entry
   typeset -U path
 fi
+
+# --- personal toolchains (sarvkk) ---
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && source "$NVM_DIR/nvm.sh"
+
+[ -f "$HOME/.cargo/env" ] && source "$HOME/.cargo/env"
+
+export PATH="$HOME/Applications:$PATH"
+alias cursor='cursor --no-sandbox'
